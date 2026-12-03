@@ -442,7 +442,7 @@ Avoid submitting passwords, private messages containing sensitive personal infor
 
 **Siddhi Mishra** · **Sumit Mishra**
 
-Developed as an academic project focused on applying artificial intelligence and machine learning techniques to cyber threat detection.
+Developed as an  project focused on applying artificial intelligence and machine learning techniques to cyber threat detection.
 
 
 
