@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.py[cod]
+models/*.joblib
+threatlens.db
+.streamlit/secrets.toml
+.pytest_cache/
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache and test files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local AI model files
+models/huggingface/
+models/*.joblib
+*.safetensors
+pytorch_model*.bin
+
+# Local database and secrets
+*.db
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Temporary test files
+ocr_test.png

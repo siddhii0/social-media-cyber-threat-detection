@@ -1,0 +1,84 @@
+{
+  "generated_at_utc": "2026-11-30T16:24:38.599059+00:00",
+  "dataset": {
+    "raw_rows": 209,
+    "deduplicated_rows": 209,
+    "train_rows": 167,
+    "test_rows": 42,
+    "class_counts": {
+      "Safe": 65,
+      "Spam": 45,
+      "Phishing": 53,
+      "Scam/Fraud": 46
+    }
+  },
+  "held_out_test": {
+    "accuracy": 0.9524,
+    "macro_f1": 0.9545,
+    "weighted_f1": 0.9532,
+    "per_class": {
+      "Safe": {
+        "precision": 1.0,
+        "recall": 0.9231,
+        "f1": 0.96,
+        "support": 13
+      },
+      "Spam": {
+        "precision": 1.0,
+        "recall": 0.8889,
+        "f1": 0.9412,
+        "support": 9
+      },
+      "Phishing": {
+        "precision": 0.8462,
+        "recall": 1.0,
+        "f1": 0.9167,
+        "support": 11
+      },
+      "Scam/Fraud": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 9
+      }
+    },
+    "labels": [
+      "Safe",
+      "Spam",
+      "Phishing",
+      "Scam/Fraud"
+    ],
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        8,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        11,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        9
+      ]
+    ]
+  },
+  "cross_validation_5fold": {
+    "accuracy_mean": 0.9044,
+    "accuracy_std": 0.0334,
+    "macro_f1_mean": 0.9012,
+    "macro_f1_std": 0.0346
+  }
+}
